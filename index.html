@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoFuture | Save Our Planet</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4fff4;
+  color: #183b24;
+  line-height: 1.6;
+}
+
+header {
+  background: #14532d;
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #b7f7bd;
+}
+
+.hero {
+  min-height: 440px;
+  padding: 90px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #14532d, #4caf50);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: #14532d;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #d9f99d;
+}
+
+section {
+  padding: 65px 8%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  color: #166534;
+  margin-bottom: 25px;
+}
+
+.about {
+  text-align: center;
+  max-width: 850px;
+  margin: auto;
+}
+
+.about p {
+  font-size: 17px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🌍 EcoFuture</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#problems">Problems</a>
+    <a href="#solutions">Solutions</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Green Today, Better Tomorrow!</h1>
+  <p>Our Earth is our home. Let's protect it together.</p>
+  <a href="#about" class="btn">Explore More</a>
+</div>
+
+<section id="about">
+  <h2 class="section-title">About Our Planet 🌱</h2>
+  <div class="about">
+    <p>
+      Earth is the only known planet that supports life.
+      It gives us air, water, food and shelter.
+      But pollution, deforestation and climate change
+      are harming our beautiful planet.
+    </p>
+    <p>
+      EcoFuture is a small step towards creating a cleaner,
+      greener and healthier world for everyone.
+    </p>
+  </div>
+</section>
+
+<section id="problems" style="background:#e7f8e8;">
+  <h2 class="section-title">Environmental Problems ⚠️</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="emoji">🏭</div>
+      <h3>Air Pollution</h3>
+      <p>Smoke from vehicles and factories makes the air unhealthy.</p>
+    </div>
+    <div class="card">
+      <div class="emoji">🌳</div>
+      <h3>Deforestation</h3>
+      <p>Cutting trees destroys forests and wildlife habitats.</p>
+    </div>
+    <div class="card">
+      <div class="emoji">🌊</div>
+      <h3>Water Pollution</h3>
+      <p>Waste and chemicals make rivers and oceans dirty.</p>
+    </div>
+    <div class="card">
+      <div class="emoji">🌡️</div>
+      <h3>Global Warming</h3>
+      <p>Rising temperatures affect our climate and nature.</p>
+    </div>
+  </div>
+</section>
+
+<section id="solutions">
+  <h2 class="section-title">How Can We Help? 💚</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="emoji">🌱</div>
+      <h3>Plant Trees</h3>
+      <p>Grow more trees and protect green spaces.</p>
+    </div>
+    <div class="card">
+      <div class="emoji">♻️</div>
+      <h3>Recycle</h3>
+      <p>Reuse materials and reduce unnecessary waste.</p>
+    </div>
+    <div class="card">
+      <div class="emoji">💧</div>
+      <h3>Save Water</h3>
+      <p>Close taps and avoid wasting clean water.</p>
+    </div>
+    <div class="card">
+      <div class="emoji">💡</div>
+      <h3>Save Energy</h3>
+      <p>Switch off lights and fans when not needed.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tips" style="background:#e7f8e8;">
+  <h2 class="section-title">Daily Green Tips 🌿</h2>
+  <div class="about">
+    <p id="tipText">Carry a reusable water bottle instead of using plastic bottles!</p>
+    <button class="btn" onclick="newTip()">Show Another Tip</button>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Our Message 💌</h2>
+  <div class="about">
+    <p>
+      Protecting the environment is everyone's responsibility.
+      Small actions can create a big difference.
+      Let's work together for a greener future!
+    </p>
+    <h3 style="margin-top:20px;color:#166534;">
+      Save Earth, Save Life! 🌍
+    </h3>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 EcoFuture | Green Today, Better Tomorrow</p>
+  <p>Made with 💚 for our planet</p>
+</footer>
+
+<style>
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+}
+
+.card h3 {
+  color: #166534;
+  margin: 10px 0;
+}
+
+.emoji {
+  font-size: 42px;
+}
+
+footer {
+  background: #14532d;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+#tipText {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+  header {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav {
+    text-align: center;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px;
+    font-size: 14px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero p {
+    font-size: 17px;
+  }
+
+  section {
+    padding: 45px 6%;
+  }
+}
+</style>
+
+<script>
+const tips = [
+  "Plant a tree and help nature grow! 🌳",
+  "Switch off lights when not needed! 💡",
+  "Save every drop of water! 💧",
+  "Avoid single-use plastic! ♻️",
+  "Keep your surroundings clean! 🌍",
+  "Use reusable bags while shopping! 🛍️",
+  "Protect birds and animals! 🐦"
+];
+
+function newTip() {
+  const randomIndex = Math.floor(Math.random() * tips.length);
+  document.getElementById("tipText").textContent = tips[randomIndex];
+}
+</script>
+
+</body>
+</html>
+
+
